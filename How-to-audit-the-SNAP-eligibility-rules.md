@@ -7,7 +7,7 @@ To audit or review the SNAP eligibility rules expressed in this API, start with 
 
 The feature tests start by defining a set of defaults under the "Background", which can be overriden for each test. 
 
-These tests are written in [Gherkin](https://en.wikipedia.org/wiki/Cucumber_(software)#Gherkin_language), a language that is meant to be human-readable to bridge the gap between business/policy oriented people and people writing code. 
+These tests are written in [Gherkin](https://en.wikipedia.org/wiki/Cucumber_(software)#Gherkin_language), a language meant to be human-readable, and to bridge the gap between business/policy oriented people and people writing code. 
 
 ## Questions, suggestions, or proposed changes
 
