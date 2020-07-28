@@ -1,6 +1,6 @@
 ## Reviewing the tests
 
-To review the SNAP eligibility rules expressed in this API, start with these files: 
+To review the SNAP eligibility rules expressed here, start with these files: 
 
 + [Virginia](https://github.com/18F/snap-js-api-prototype/blob/main/features/va.feature)
 + [Illinois](https://github.com/18F/snap-js-api-prototype/blob/main/features/il.feature)
