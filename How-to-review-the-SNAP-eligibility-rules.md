@@ -1,5 +1,3 @@
-_This How to is for a policy or business person, or a developer._
-
 ## Reviewing the tests
 
 To review the SNAP eligibility rules expressed in this API, start with these files: 
@@ -9,7 +7,7 @@ To review the SNAP eligibility rules expressed in this API, start with these fil
 
 These tests are written in a programming language called [Gherkin](https://en.wikipedia.org/wiki/Cucumber_(software)#Gherkin_language), which is meant to be readable by non-programmers and programmers alike. 
 
-The files contain scenarios -- for each scenario, you can check that the results (marked with "Then...") are what you would expect given the household information for the scenario (marked with "Given...").
+The files contain scenarios. For each scenario, you can check that the results (marked with "Then...") are what you expect given the household information (marked with "Given...").
 
 ## Questions, suggestions, or proposed changes
 
