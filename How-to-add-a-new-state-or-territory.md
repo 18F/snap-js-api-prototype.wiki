@@ -37,7 +37,7 @@ Here is an example of the shape of this data:
 
 To add a new state or territory to the file:
 
-1. Add the state key (examples: `"VA", "IL"`) to the outermost layer of the config option. 
+1. Add the state key (examples: `"VA", "IL"`) to the outermost layer of the config option. Use the [U.S. Postal Abbreviation](https://pe.usps.com/text/pub28/28apb.htm) of the state or territory for this key. 
 2. Add the current year to the next level. This helps us pin each set of state configuration to a point in time.
 3. Add information about Broad-Based Categorical Eligibility, income and asset limits. (See below.)
 4. Add information about state deduction options. (See below.)
