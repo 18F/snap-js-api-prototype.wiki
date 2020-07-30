@@ -41,7 +41,7 @@ The number of people in the household.
 
 #### `state_or_territory (string, required)`
 
-The [U.S. Postal Abbreviation](https//pe.usps.com/text/pub28/28apb.htm) of the household's state or U.S. territory.
+The [U.S. Postal Abbreviation](https://pe.usps.com/text/pub28/28apb.htm) of the household's state or U.S. territory.
 
 *DEV NOTE:* Handling of codes for territories is currently inconsistent and needs to be fixed.
 
