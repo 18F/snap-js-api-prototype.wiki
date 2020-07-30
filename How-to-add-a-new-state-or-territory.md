@@ -1,4 +1,4 @@
-There are two chunks of work to add a new state or territory:
+There are two chunks of work to add a new state or territory to this SNAP eligibility API:
 
 1. Look up the state or territory's SNAP rules and add them to the [state_options.js](https://github.com/18F/snap-js-api-prototype/blob/main/src/program_data/state_options.js) file.
 2. Add an integration test for the state in the [features folder](https://github.com/18F/snap-js-api-prototype/tree/main/features).
