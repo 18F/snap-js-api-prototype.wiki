@@ -7,7 +7,7 @@ There are two steps to adding a new state or territory:
 
 ## Adding state options
 
-All states and territories share a core set of federal SNAP eligibility rules. At the same time, "SNAP’s statutes, regulations, and waivers provide state agencies with various policy options that enable state agencies to adapt their programs to meet the unique needs of states" ([FNS](https://www.fns.usda.gov/snap/waivers/state-options-report]).
+All states and territories share a core set of federal SNAP eligibility rules. At the same time, "SNAP’s statutes, regulations, and waivers provide state agencies with various policy options that enable state agencies to adapt their programs to meet the unique needs of states" ([FNS](https://www.fns.usda.gov/snap/waivers/state-options-report)).
 
 We express these differences as configuration in the project [state_options.js](https://github.com/18F/snap-js-api-prototype/blob/main/src/program_data/state_options.js) file. To add a new state or territory to the file:
 
