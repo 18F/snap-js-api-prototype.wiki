@@ -42,6 +42,14 @@ To add a new state or territory to the file:
 3. Add information about Broad-Based Categorical Eligibility, income and asset limits. (See below.)
 4. Add information about state deduction options. (See below.)
 
+### BBCE, income, and asset limits
+
+Broad-Based Categorical Eligibility (BBCE) is a state option that allows states to customize their own income and asset limits for SNAP eligibility. 
+
+
+
+### Deductions
+
 ## Adding tests
 
 TK
