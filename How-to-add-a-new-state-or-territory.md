@@ -5,9 +5,35 @@ There are two chunks of work to add a new state or territory to this SNAP eligib
 
 ## Adding state options
 
-All states and territories share a core set of federal SNAP eligibility rules. At the same time, "SNAP’s statutes, regulations, and waivers provide state agencies with various policy options that enable state agencies to adapt their programs to meet the unique needs of states" ([FNS](https://www.fns.usda.gov/snap/waivers/state-options-report)).
+All states and territories share a core set of federal SNAP eligibility rules. At the same time: "SNAP’s statutes, regulations, and waivers provide state agencies with various policy options that enable state agencies to adapt their programs to meet the unique needs of states" ([FNS](https://www.fns.usda.gov/snap/waivers/state-options-report)).
 
 We express these differences as configuration in the project [state_options.js](https://github.com/18F/snap-js-api-prototype/blob/main/src/program_data/state_options.js) file. 
+
+Here is an example of the shape of this data: 
+
+```
+'IL': {
+    '2020': {
+        // Broad-based categorical eligibility, resource and income limits:
+        'uses_bbce': true,
+        'resource_limit_elderly_or_disabled': null,
+        'resource_limit_elderly_or_disabled_income_twice_fpl': 3500,
+        'resource_limit_non_elderly_or_disabled': null,
+        'gross_income_limit_factor': 1.65,
+        // State deduction options:
+        'child_support_payments_treatment': 'EXCLUDE',
+        'standard_medical_deduction': true,
+        'standard_medical_deduction_amount': 200,
+        'standard_medical_deduction_ceiling': 200,
+        'standard_utility_allowances': {
+            'BASIC_LIMITED_ALLOWANCE': 328,
+            'HEATING_AND_COOLING': 478,
+            'PHONE': 30,
+            'SINGLE_UTILITY_ALLOWANCE': 74
+        }
+    }
+}
+```
 
 To add a new state or territory to the file:
 
