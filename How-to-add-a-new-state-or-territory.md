@@ -46,7 +46,8 @@ To add a new state or territory to the file:
 
 Broad-Based Categorical Eligibility (BBCE) is a state option that allows states to customize their own income and asset limits for SNAP eligibility. 
 
-
+See [this PDF from USDA, December 2019](https://fns-prod.azureedge.net/sites/default/files/resource-files/BBCE2019%28December%29.pdf
+) for information about BBCE. If a state or territory is listed in the PDF, set `use_bbce: true`; otherwise set `use_bbce: false`. For this step, and every step in this document, it's best if you can double-check with someone who knows the state or territorial SNAP program well, such as a human services staffer or a legal aid attorney.
 
 ### Deductions
 
