@@ -5,7 +5,7 @@ There are two chunks of work to add a new state or territory to this SNAP eligib
 
 ## Adding state options
 
-All states and territories share a core set of federal SNAP eligibility rules. At the same time: "SNAP’s statutes, regulations, and waivers provide state agencies with various policy options that enable state agencies to adapt their programs to meet the unique needs of states" ([FNS](https://www.fns.usda.gov/snap/waivers/state-options-report)).
+All states and territories share a core set of federal SNAP eligibility rules. At the same time: "SNAP’s statutes, regulations, and waivers provide state agencies with various policy options that enable state agencies to adapt their programs to meet the unique needs of states" ([source](https://www.fns.usda.gov/snap/waivers/state-options-report)).
 
 We express these differences as configuration in the project [state_options.js](https://github.com/18F/snap-js-api-prototype/blob/main/src/program_data/state_options.js) file. 
 
@@ -80,7 +80,11 @@ Some states allow a standard medical deduction for elderly or disabled household
 
 #### `standard_utility_allowances`
 
-TK
+Some states allow households to deduct a standard amount for utility bills rather than actual utility costs. Because states implement standard utility allowances (SUAs) differently, depending on the state, you may need to write some custom code within the `ShelterDeduction` class to handle a state's logic. 
+
+For example, USDA says: "SUA’s vary based on  household size in Arizona, Guam, Hawaii, North Carolina, Tennessee, and Virginia. SUA’s vary based on location in Alaska and New York." ([source](https://www.fns.usda.gov/snap/eligibility/deduction/standard-utility-allowances))
+
+The [USDA website on Standard Utility Allowance](https://www.fns.usda.gov/snap/eligibility/deduction/standard-utility-allowances) contains data on SUAs by state; however, checking the state SNAP manual or a local expert for the most up-to-date information is a good idea.
 
 ## Adding tests
 
