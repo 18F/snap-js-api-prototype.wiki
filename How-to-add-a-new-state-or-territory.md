@@ -1,4 +1,4 @@
-_This documentation is meant fkr web developers._
+_This documentation is meant for web developers._
 
 There are two chunks of work to add a new state or territory to this SNAP eligibility API:
 
