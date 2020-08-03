@@ -62,6 +62,10 @@ Use the "Gross Income Limit of TANF/MOE Program" column in the USDA Broad-Based 
 
 ### Deductions
 
+Figuring out the exact rules for state SNAP deductions can be tricky. You might find different or contradictory information across the [USDA State Options Report](https://www.fns.usda.gov/snap/waivers/state-options-report), legal aid websites, and other sources. The most authoritative source is the state or territory's SNAP manual. 
+
+That said, **[the most recent USDA State Options Report](https://fns-prod.azureedge.net/sites/default/files/snap/14-State-Options.pdf)** is a starting point.
+
 #### `child_support_payments_treatment`
 
 TK 
