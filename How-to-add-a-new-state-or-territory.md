@@ -3,7 +3,7 @@ _This documentation is meant for web developers._
 There are two chunks of work to add a new state or territory to this SNAP eligibility API:
 
 1. Look up the state or territory's SNAP rules and add them to the [state_options.js](https://github.com/18F/snap-js-api-prototype/blob/main/src/program_data/state_options.js) file.
-2. Add an integration test for the state in the [features folder](https://github.com/18F/snap-js-api-prototype/tree/main/features).
+2. Add an integration test for the state. ([examples](https://github.com/18F/snap-js-api-prototype/tree/main/features))
 
 ## Adding state options
 
@@ -90,4 +90,6 @@ The [USDA website on Standard Utility Allowance](https://www.fns.usda.gov/snap/e
 
 ## Adding tests
 
-TK
+Once you've added a state's data to the state_options.js file, please add some integration tests to verify what you've added.
+
+See the ([/features](https://github.com/18F/snap-js-api-prototype/tree/main/features)) folder for examples.
