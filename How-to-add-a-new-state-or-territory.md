@@ -94,4 +94,4 @@ Once you've added a state's data to the state_options.js file, please add integr
 
 See the [/features](https://github.com/18F/snap-js-api-prototype/tree/main/features) folder for examples. Depending on the level at which you'd like to use the API, you may need more or fewer tests.
 
-You may want to experiment with writing and editing the Gherkin tests collaboratively with a state policy or legal expert in SNAP. 
+You may want to experiment with writing and editing the Gherkin tests collaboratively with a state policy or legal expert in SNAP. If you experiment with this, [please let us know how it goes](eligibility-apis-initiative@gsa.gov)!
