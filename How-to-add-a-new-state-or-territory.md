@@ -90,6 +90,8 @@ The [USDA website on Standard Utility Allowance](https://www.fns.usda.gov/snap/e
 
 ## Adding tests
 
-Once you've added a state's data to the state_options.js file, please add some integration tests to verify what you've added.
+Once you've added a state's data to the state_options.js file, please add integration tests to verify what you've added. These tests are written in a programming language called [Gherkin](https://en.wikipedia.org/wiki/Cucumber_(software)#Gherkin_language), which is meant to be readable by non-programmers and programmers alike. 
 
-See the ([/features](https://github.com/18F/snap-js-api-prototype/tree/main/features)) folder for examples.
+See the [/features](https://github.com/18F/snap-js-api-prototype/tree/main/features) folder for examples. Depending on the level at which you'd like to use the API, you may need more or fewer tests.
+
+You may want to experiment with writing and editing the Gherkin tests collaboratively with a state policy or legal expert in SNAP. 
