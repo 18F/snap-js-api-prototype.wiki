@@ -44,30 +44,35 @@ To add a new state or territory to the file:
 
 ### BBCE, income, and asset limits
 
-#### `use_bbce`
+See **[the USDA Broad-Based Categorical Eligibility Chart PDF from December 2019](https://fns-prod.azureedge.net/sites/default/files/resource-files/BBCE2019%28December%29.pdf)** for information about these fields. 
+
+#### `uses_bbce`
 
 Broad-Based Categorical Eligibility (BBCE) is a state option that allows states to customize their own income and asset limits for SNAP eligibility. 
 
-See [this PDF from USDA, December 2019](https://fns-prod.azureedge.net/sites/default/files/resource-files/BBCE2019%28December%29.pdf
-) for information about BBCE. If a state or territory is listed in the PDF, set `use_bbce: true`; otherwise set `use_bbce: false`. For this step, and every step in this document, it's best if you can double-check with someone who knows the state or territorial SNAP program well, such as a human services staffer or a legal aid attorney.
+If a state or territory is listed in the Broad-Based Categorical Eligibility Chart, set `uses_bbce: true`; otherwise set `uses_bbce: false`. For this step, and every step in this document, it's best if you can double-check with someone who knows the state or territorial SNAP program well, such as a human services staffer or a legal aid attorney.
 
-#### `resource_limit_elderly_or_disabled`
+#### `resource_limit_elderly_or_disabled`, `resource_limit_non_elderly_or_disabled`, `resource_limit_elderly_or_disabled_income_twice_fpl`
 
-TK
-
-#### `resource_limit_non_elderly_or_disabled`
-
-TK 
-
-#### `resource_limit_elderly_or_disabled_income_twice_fpl`
-
-TK
+Use the "Asset Limit of TANF/MOE Program" column in the USDA Broad-Based Categorical Eligibility Chart to determine the values for these fields.
 
 #### `gross_income_limit_factor`
 
-TK
+Use the "Gross Income Limit of TANF/MOE Program" column in the USDA Broad-Based Categorical Eligibility Chart to determine the value for this field.
 
 ### Deductions
+
+#### `child_support_payments_treatment`
+
+TK 
+
+#### `standard_medical_deduction`, `standard_medical_deduction_amount', `standard_medical_deduction_ceiling`
+
+TK
+
+#### `standard_utility_allowances`
+
+TK
 
 ## Adding tests
 
