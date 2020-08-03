@@ -68,11 +68,15 @@ That said, **[the most recent USDA State Options Report](https://fns-prod.azuree
 
 #### `child_support_payments_treatment`
 
-TK 
+Some states treat court-ordered child support payments as a deduction (from gross to net income) for SNAP purposes, others exclude it from gross income entirely. Check the Treatment of Child Support Payments page in the most recent USDA State Options Report, or consult the state SNAP manual or a local expert. 
 
-#### `standard_medical_deduction`, `standard_medical_deduction_amount', `standard_medical_deduction_ceiling`
+#### `standard_medical_deduction`, `standard_medical_deduction_amount`, `standard_medical_deduction_ceiling`
 
-TK
+Some states allow a standard medical deduction for elderly or disabled household members whose unreimbursed medical expenses come to more than $35 monthly. The Demonstrations for the Elderly and Disabled page in the most recent USDA State Options Report gives a little bit of information on this topic, but consulting the state SNAP manual or a local expert is best. 
+
++ `standard_medical_deduction` (boolean): Does the state allow for a standard medical deduction?
++ `standard_medical_deduction_amount` (number): What is the standard medical deduction amount? 
++ `standard_medical_deduction_ceiling` (number): Beyond what medical expense amount should we stop using the standard deduction and use the medical expenses amount?
 
 #### `standard_utility_allowances`
 
