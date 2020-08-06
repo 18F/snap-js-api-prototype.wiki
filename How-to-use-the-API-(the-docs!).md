@@ -52,7 +52,6 @@ const response = new SnapAPI.SnapEstimateEntrypoint(inputs).calculate();
 * [court_ordered_child_support_payments (integer, optional)](#court_ordered_child_support_payments-int-optional)
 * [rent_or_mortgage (integer, optional)](#rent_or_mortgage-int-optional)
 * [homeowners_insurance_and_taxes (integer, optional)](#homeowners_insurance_and_taxes-int-optional)
-* [utility_costs (integer, optional)](#utility_costs-int-optional)
 * [utility_allowance (string, optional)](#utility_allowance-str-optional)
 * [use_emergency_allotment (boolean, optional)](#use_emergency_allotment-bool-optional)
 
@@ -108,12 +107,6 @@ Monthly rent or mortgage payment costs in dollars.
 #### `homeowners_insurance_and_taxes (integer, optional)`
 
 Monthly costs of homeowners insurance and property taxes, in dollars.
-
-#### `utility_costs (integer, optional)`
-
-The monthly utility costs of the household in dollars, if the household is in a state or territory that does not use mandatory Standard Utility Allowances.
-
-Send `0` or do not send any value for this field if you send a value for `utility_allowance` (see below).
 
 #### `utility_allowance (string, optional)`
 
