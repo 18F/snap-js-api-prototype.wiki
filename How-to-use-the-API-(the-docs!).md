@@ -214,3 +214,7 @@ Experimental feature. This is an array of objects that explain the different fac
   * `sort_order`: Order in which to logically display the factor.
   * `result`: A boolean or integer result for this factor. (Boolean results for test such as "Gross Income Test" or "Net Income Test", integers for factors such as "Gross Income" or "Net Income".)
   * `explanation`: An array of sentences (strings) that explain the logic and math behind this factor. Each sentence in the array represents a line or paragraph.
+  * `type`: One of "test", "income", or "amount". 
+    * `"test"`: Net Income Test, Gross Income Test, Asset Test
+    * `"income"`: Net Income Calculation, Gross Income Calculation
+    * `"amount"`: Benefit Amount Calculation
