@@ -9,6 +9,28 @@ This prototype SNAP API calculates a household's estimated eligibility for the S
 
 Note that not all U.S. states are well-supported by the prototype API at this stage. States are being added one-by-one, based on partnership interest and other factors. 
 
+## Example query
+
+```
+const inputs = {
+    court_ordered_child_support_payments: 0
+    dependent_care_costs: 0
+    homeowners_insurance_and_taxes: 0
+    household_includes_elderly_or_disabled: false
+    household_size: 2
+    medical_expenses_for_elderly_or_disabled: 0
+    monthly_job_income: 1200
+    monthly_non_job_income: 300
+    rent_or_mortgage: 1900
+    resources: 700
+    state_or_territory: "VA"
+    use_emergency_allotment: true
+    utility_allowance: "NONE"
+};
+
+const response = new SnapAPI.SnapEstimateEntrypoint(inputs).calculate();
+```
+
 # Table of Contents
 
 + [Inputs (summary)](#inputs-summary)
